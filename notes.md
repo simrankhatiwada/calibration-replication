@@ -20,3 +20,17 @@ probability of almost 50%
 
 ## What I don't understand yet
 => How we can make high fraud probability to normal probability.
+
+
+# DAY - 02
+(227845, 30) (56962, 30)  # X_train.shape, X_test.shape
+Class           # y_train.value_counts()
+0    227451
+1       394
+Name: count, dtype: int64
+Class          # y_test.value_counts()
+0    56864
+1       98
+Name: count, dtype: int64
+0.17292457591783889  # y-train fraud 
+0.17204452090867595  # y-test fraud 
