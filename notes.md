@@ -34,3 +34,13 @@ Class          # y_test.value_counts()
 Name: count, dtype: int64
 0.17292457591783889  # y-train fraud 
 0.17204452090867595  # y-test fraud 
+
+
+# DAY - 03
+
+I think the model average predicted fraud probability will be higher than the real fraud rate of 0.17% because we have splited the data in two form, training and test. So I think this will affect the probability.
+
+Result: mean prob 0.1806%, real rate 0.1720%, Brier 0.000377.
+My reason was wrong: the split kept the same fraud rate. The model
+is well calibrated because it trained on the real fraud rate.
+Baseline to beat/compare against tomorrow.
