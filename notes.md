@@ -1,0 +1,22 @@
+# Paper notes: Calibrating Probability with Undersampling
+
+Paper: Dal Pozzolo et al., 2015
+
+## 1. What problem are they solving?
+=> They are solving the problem created by undersamping. Let's say in a dataset if there are 1% of fraud, then you undersample the dataset now it have 50% of fraud and 50% of normal transaction. Now if we run this model then the probability of fraud is high because it is taught like that. 
+
+## 2. Why would a bank care?
+=> Bank would care because if the model have high fraud probability then for the normal transaction also it will detect fraud on that and the transcation will be blocked.
+
+## 3. What do they propose?
+=> They propose a formula applied after training. It takes the inflated
+probability from the undersampled model and uses beta (how much of the
+normal class we threw away) to push it back down to p', which is closer
+to the real-world probability. The model itself is not retrained.
+
+## Key idea in my own words
+After undersampling, the model's fraud probabilities are too high because the model are only taught with the fraud 
+probability of almost 50%
+
+## What I don't understand yet
+=> How we can make high fraud probability to normal probability.
